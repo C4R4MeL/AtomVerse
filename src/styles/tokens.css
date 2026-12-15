@@ -1,0 +1,66 @@
+:root {
+  /* Stage (constant across light and dark themes) */
+  --stage-bg: #0c1424;
+  --stage-bg-2: #16213a;
+  --stage-line: #2b3a5c;
+
+  /* Particles */
+  --elektron: #3da5f5;
+  --proton: #e8456b;
+  --neutron: #9aa3ad;
+
+  /* Worksheet, light mode */
+  --kertas: #f4f6f2;
+  --panel: #ffffff;
+  --tinta: #14202b;
+  --tinta-pudar: #5a6b78;
+  --garis: #d5dcd6;
+
+  /* Status and accent */
+  --sorot: #f2b441;
+  --benar: #2e9e6b;
+  --salah: #d9534f;
+  --aksen: #0b6e6e;
+  --aksen-teks: #ffffff;
+
+  /* Periodic table blocks */
+  --blok-s: #dff1e4;
+  --blok-p: #dce8f8;
+  --blok-d: #f6ebd0;
+  --blok-f: #eadff2;
+
+  /* Shape radii from DESIGN.md */
+  --radius-control: 6px;
+  --radius-panel: 14px;
+  --radius-chip: 9999px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --kertas: #0f1822;
+    --panel: #17232f;
+    --tinta: #e6eef2;
+    --tinta-pudar: #93a9b3;
+    --garis: #26383f;
+    --aksen: #3cc4c4;
+    --aksen-teks: #0f1822;
+    --blok-s: #1b3a2b;
+    --blok-p: #1b2d47;
+    --blok-d: #403517;
+    --blok-f: #34223f;
+  }
+}
+
+:root[data-theme="dark"] {
+  --kertas: #0f1822;
+  --panel: #17232f;
+  --tinta: #e6eef2;
+  --tinta-pudar: #93a9b3;
+  --garis: #26383f;
+  --aksen: #3cc4c4;
+  --aksen-teks: #0f1822;
+  --blok-s: #1b3a2b;
+  --blok-p: #1b2d47;
+  --blok-d: #403517;
+  --blok-f: #34223f;
+}
