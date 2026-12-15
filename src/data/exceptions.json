@@ -1,0 +1,173 @@
+[
+  {
+    "z": 24,
+    "symbol": "Cr",
+    "mode": "core",
+    "overrides": {
+      "4s": 1,
+      "3d": 5
+    }
+  },
+  {
+    "z": 29,
+    "symbol": "Cu",
+    "mode": "core",
+    "overrides": {
+      "4s": 1,
+      "3d": 10
+    }
+  },
+  {
+    "z": 41,
+    "symbol": "Nb",
+    "mode": "advanced",
+    "overrides": {
+      "5s": 1,
+      "4d": 4
+    }
+  },
+  {
+    "z": 42,
+    "symbol": "Mo",
+    "mode": "advanced",
+    "overrides": {
+      "5s": 1,
+      "4d": 5
+    }
+  },
+  {
+    "z": 44,
+    "symbol": "Ru",
+    "mode": "advanced",
+    "overrides": {
+      "5s": 1,
+      "4d": 7
+    }
+  },
+  {
+    "z": 45,
+    "symbol": "Rh",
+    "mode": "advanced",
+    "overrides": {
+      "5s": 1,
+      "4d": 8
+    }
+  },
+  {
+    "z": 46,
+    "symbol": "Pd",
+    "mode": "advanced",
+    "overrides": {
+      "5s": 0,
+      "4d": 10
+    }
+  },
+  {
+    "z": 47,
+    "symbol": "Ag",
+    "mode": "advanced",
+    "overrides": {
+      "5s": 1,
+      "4d": 10
+    }
+  },
+  {
+    "z": 57,
+    "symbol": "La",
+    "mode": "advanced",
+    "overrides": {
+      "4f": 0,
+      "5d": 1
+    }
+  },
+  {
+    "z": 58,
+    "symbol": "Ce",
+    "mode": "advanced",
+    "overrides": {
+      "4f": 1,
+      "5d": 1
+    }
+  },
+  {
+    "z": 64,
+    "symbol": "Gd",
+    "mode": "advanced",
+    "overrides": {
+      "4f": 7,
+      "5d": 1
+    }
+  },
+  {
+    "z": 78,
+    "symbol": "Pt",
+    "mode": "advanced",
+    "overrides": {
+      "6s": 1,
+      "5d": 9
+    }
+  },
+  {
+    "z": 79,
+    "symbol": "Au",
+    "mode": "advanced",
+    "overrides": {
+      "6s": 1,
+      "5d": 10
+    }
+  },
+  {
+    "z": 89,
+    "symbol": "Ac",
+    "mode": "advanced",
+    "overrides": {
+      "5f": 0,
+      "6d": 1
+    }
+  },
+  {
+    "z": 90,
+    "symbol": "Th",
+    "mode": "advanced",
+    "overrides": {
+      "5f": 0,
+      "6d": 2
+    }
+  },
+  {
+    "z": 91,
+    "symbol": "Pa",
+    "mode": "advanced",
+    "overrides": {
+      "5f": 2,
+      "6d": 1
+    }
+  },
+  {
+    "z": 92,
+    "symbol": "U",
+    "mode": "advanced",
+    "overrides": {
+      "5f": 3,
+      "6d": 1
+    }
+  },
+  {
+    "z": 93,
+    "symbol": "Np",
+    "mode": "advanced",
+    "overrides": {
+      "5f": 4,
+      "6d": 1
+    }
+  },
+  {
+    "z": 96,
+    "symbol": "Cm",
+    "mode": "advanced",
+    "overrides": {
+      "5f": 7,
+      "6d": 1
+    }
+  }
+]
