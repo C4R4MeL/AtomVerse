@@ -13,7 +13,7 @@ Satu tugas per sesi agen. Centang `[x]` setelah semua kriteria penerimaan terpen
 
 - [x] **T1.1 Data unsur.** `elements.json` 118 unsur (sumber dan lisensi dicatat di `DATA_SOURCES.md`), `exceptions.json` (Cr, Cu wajib).
   *Penerimaan:* skema tervalidasi; Z 1–118 lengkap; nama Indonesia ada.
-- [ ] **T1.2 Konfigurasi.** `configuration.ts`: netral, kation, anion, jumlah elektron per kulit.
+- [x] **T1.2 Konfigurasi.** `configuration.ts`: netral, kation, anion, jumlah elektron per kulit.
   *Penerimaan:* semua vektor uji di `CONTENT_SPEC.md` bagian 4 yang terkait konfigurasi lulus.
 - [ ] **T1.3 Sistem periodik.** `periodic.ts`: posisi grid, periode, golongan A/B, blok, kasus He.
   *Penerimaan:* Na, Cl, Fe, He lulus; semua 118 unsur punya posisi unik.
