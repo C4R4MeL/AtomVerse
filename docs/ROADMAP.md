@@ -6,7 +6,7 @@ Satu tugas per sesi agen. Centang `[x]` setelah semua kriteria penerimaan terpen
 
 - [x] **T0.1 Inisialisasi proyek.** Next.js + TypeScript strict + Tailwind + Vitest + ESLint. Salin `docs/` dan `AGENTS.md`, taruh prototipe di `prototype/`.
   *Penerimaan:* `npm run dev`, `test`, `lint`, `build` berjalan; ada satu tes contoh.
-- [ ] **T0.2 Token desain.** Buat `src/styles/tokens.css` dari `DESIGN.md`, muat font, sediakan mode terang dan gelap.
+- [x] **T0.2 Token desain.** Buat `src/styles/tokens.css` dari `DESIGN.md`, muat font, sediakan mode terang dan gelap.
   *Penerimaan:* halaman contoh memakai token; tidak ada warna hardcode.
 
 ## Tahap 1 — Mesin kimia (sekitar 3–5 hari)
