@@ -90,6 +90,35 @@ describe("electron configuration test vectors (CONTENT_SPEC section 4)", () => {
   });
 });
 
+describe("transition metal ions and halide anion", () => {
+  it("removes 4s electrons before 3d for transition metal cations", () => {
+    expect(
+      formatNobleGasConfiguration(getAtomConfiguration(26, { charge: 2 })),
+    ).toBe("[Ar] 3d⁶");
+    expect(
+      formatNobleGasConfiguration(getAtomConfiguration(24, { charge: 3 })),
+    ).toBe("[Ar] 3d³");
+    expect(
+      formatNobleGasConfiguration(getAtomConfiguration(29, { charge: 1 })),
+    ).toBe("[Ar] 3d¹⁰");
+    expect(
+      formatNobleGasConfiguration(getAtomConfiguration(29, { charge: 2 })),
+    ).toBe("[Ar] 3d⁹");
+    expect(
+      formatNobleGasConfiguration(getAtomConfiguration(30, { charge: 2 })),
+    ).toBe("[Ar] 3d¹⁰");
+    expect(
+      formatNobleGasConfiguration(getAtomConfiguration(25, { charge: 2 })),
+    ).toBe("[Ar] 3d⁵");
+  });
+
+  it("computes Cl- (Z=17, charge=-1) matching neutral Ar configuration", () => {
+    const clMinus = getAtomConfiguration(17, { charge: -1 });
+    expect(clMinus).toEqual(getAtomConfiguration(18));
+    expect(formatNobleGasConfiguration(clMinus)).toBe("[Ne] 3s² 3p⁶");
+  });
+});
+
 describe("exception modes (core vs advanced)", () => {
   it("keeps pure Aufbau for non-core exceptions in default mode and applies them in advanced mode", () => {
     const moDefault = getAtomConfiguration(42);
