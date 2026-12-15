@@ -165,7 +165,7 @@ function buildAufbauSubshells(electrons) {
 }
 
 function parsePubChemConfig(rawConfig) {
-  const cleaned = rawConfig.replace(/\(predicted\)/g, "").trim();
+  const cleaned = rawConfig.replace(/\([^)]*\)/g, "").trim();
   const result = {};
 
   const coreMatch = cleaned.match(/^\[([A-Za-z]+)\]/);
